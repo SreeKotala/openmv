@@ -157,7 +157,7 @@
 #define IMLIB_ENABLE_DATAMATRICES
 
 // Enable find_barcodes() (42 KB)
-#define IMLIB_ENABLE_BARCODES
+// #define IMLIB_ENABLE_BARCODES
 
 // Enable find_features()
 #define IMLIB_ENABLE_FEATURES
