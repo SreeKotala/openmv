@@ -190,6 +190,9 @@
 // Stereo Imaging
 // #define IMLIB_ENABLE_STEREO_DISPARITY
 
+//Disable GPL ( no Barcodes)
+#define OMV_NO_GPL
+
 // Fast debayer
 #define IMLIB_ENABLE_DEBAYER_OPTIMIZATION
 #endif
